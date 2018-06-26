@@ -1,0 +1,28 @@
+# -tiles from tiles surface-
+# replace my Sprite class with pygame Sprite?
+# -get character tile-
+# -move character around-
+# collisions
+# change sprite color
+# config
+#* view settings
+#* tiles location
+#* other options
+#* keyboard settings
+# menus
+#* take control from other handlers
+#* draw menus
+
+----
+
+# animated sprites
+# character
+#* health
+#* inventory
+# npcs
+# world
+#* generate floors and walls
+#* generate items
+#* spawn npcs
+#* move up and down stairs
+# items
