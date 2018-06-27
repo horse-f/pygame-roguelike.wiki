@@ -1,5 +1,5 @@
 # -tiles from tiles surface-
-# replace my Sprite class with pygame Sprite?
+# -replace my Sprite class with pygame Sprite?-
 # -get character tile-
 # -move character around-
 # collisions
