@@ -2,6 +2,7 @@
 # -replace my Sprite class with pygame Sprite?-
 # -get character tile-
 # -move character around-
+# basic world generation
 # collisions
 # change sprite color
 # config
