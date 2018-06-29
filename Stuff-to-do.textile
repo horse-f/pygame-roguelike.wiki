@@ -3,6 +3,9 @@
 # -get character tile-
 # -move character around-
 # basic world generation
+#* -refactor program structure-
+#* create controller for world blocks
+#* on load create some blocks
 # collisions
 # change sprite color
 # config
