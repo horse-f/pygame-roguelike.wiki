@@ -8,14 +8,21 @@
 #* on load create some blocks
 # collisions
 # change sprite color
-# config
+# -load config-
 #* view settings
-#* tiles location
+#* -tiles location-
 #* other options
-#* keyboard settings
+#* -keyboard settings-
 # menus
 #* take control from other handlers
 #* draw menus
+# refactor event handling
+#* should handle events on update
+# turn service
+# get rid of updateWorld
+# parse and sanitize config and keyboard settings
+# start up script should automatically wire up packages
+# refactor Event service
 
 ----
 
