@@ -1,4 +1,5 @@
-# find how sprites added to a controller can be added to the render group for the scene
+# -find how sprites added to a controller can be added to the render group for the scene-
+#* draw and undraw objects added to the scene
 # -tiles from tiles surface-
 # -replace my Sprite class with pygame Sprite?-
 # -get character tile-
