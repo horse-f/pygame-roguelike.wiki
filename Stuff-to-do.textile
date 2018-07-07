@@ -6,8 +6,10 @@
 # -move character around-
 # basic world generation
 #* -refactor program structure-
-#* create controller for world blocks
-#* on load create some blocks
+#* -create controller for world blocks-
+#* -on load create some blocks-
+#* random terrain generation
+#* generate structures
 # collisions
 # change sprite color
 # -load config-
