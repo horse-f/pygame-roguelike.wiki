@@ -27,6 +27,7 @@
 # extend Scene class
 #* create and "objects" dict
 #* adding object to the scene will automatically run the init, load, update functions
+# sprite layering
 
 
 ----
