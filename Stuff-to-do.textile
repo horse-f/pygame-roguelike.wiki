@@ -16,11 +16,10 @@
 # menus
 #* take control from other handlers
 #* draw menus
-# refactor event handling
-#* should handle events on update
+# -refactor event handling-
 # turn service
 # parse and sanitize config and keyboard settings
-# add pause to the game (esc menu in event form)
+# -add pause to the game (esc menu in event form)-
 # extend Scene class
 #* create and "objects" dict
 #* adding object to the scene will automatically run the init, load, update functions
