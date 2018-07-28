@@ -30,6 +30,7 @@
 #* -adding object to the scene will automatically run the init, load, update functions-
 # sprite layering
 # -cameras-
+#* improve draw times
 # start up script should automatically wire up packages
 
 ----
